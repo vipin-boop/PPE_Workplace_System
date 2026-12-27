@@ -1,0 +1,116 @@
+/* Import modern font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+/* Full page center with PPE themed background */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+
+  /* PPE Construction Safety Background */
+  background:
+    linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)),
+    url("https://miro.medium.com/v2/0*ojc0v8la1o5iR4NI.png")
+    no-repeat center center/cover;
+
+  position: relative;
+}
+
+/* Glass Card */
+.login-card {
+  width: 400px;
+  padding: 45px;
+  border-radius: 22px;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+  text-align: center;
+  color: #ffffff;
+
+  transition: all 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Title */
+.login-title {
+  margin-bottom: 10px;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+/* Subtitle */
+.login-subtitle {
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 35px;
+}
+
+/* Input fields */
+.login-input {
+  width: 100%;
+  padding: 15px 18px;
+  margin-bottom: 20px;
+
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.login-input::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.login-input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.35);
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Modern button */
+.login-button {
+  width: 100%;
+  padding: 15px;
+
+  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  color: white;
+
+  border: none;
+  border-radius: 14px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(14, 165, 233, 0.45);
+}
+
+.login-button:active {
+  transform: scale(0.97);
+}
+
+.login-button:disabled {
+  background: #64748b;
+  cursor: not-allowed;
+  box-shadow: none;
+}

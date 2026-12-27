@@ -1,0 +1,1 @@
+VIOLATION_COOLDOWN = 30  # seconds

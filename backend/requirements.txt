@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+opencv-python
+ultralytics
+numpy
+insightface
+onnxruntime
